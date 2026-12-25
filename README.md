@@ -1,4 +1,4 @@
-![Prism Companion](docs/header.svg)
+![Prism Companion — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
 
 # Prism Companion
 
