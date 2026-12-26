@@ -1,0 +1,21 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="128dp" android:height="128dp"
+    android:viewportWidth="128" android:viewportHeight="128">
+    <!-- Buddy keeps Prism's mint and violet identity on dark panels. -->
+    <path android:fillColor="#B49CFF"
+        android:pathData="M60,19H68V34H60ZM64,7A7,7 0,1 0,64 21A7,7 0,1 0,64 7Z"/>
+    <path android:fillColor="#B49CFF"
+        android:pathData="M19,49H33V72H19Q13,72 13,66V55Q13,49 19,49ZM109,49H95V72H109Q115,72 115,66V55Q115,49 109,49Z"/>
+    <path android:fillColor="#87F3D1"
+        android:pathData="M44,31H84Q105,31 105,52V67Q105,88 84,88H44Q23,88 23,67V52Q23,31 44,31Z"/>
+    <path android:fillColor="#112435"
+        android:pathData="M44,40H84Q96,40 96,52V67Q96,79 84,79H44Q32,79 32,67V52Q32,40 44,40Z"/>
+    <path android:fillColor="#EDF4F5"
+        android:pathData="M46,50H52Q56,50 56,54V59Q56,63 52,63H46Q42,63 42,59V54Q42,50 46,50ZM76,50H82Q86,50 86,54V59Q86,63 82,63H76Q72,63 72,59V54Q72,50 76,50Z"/>
+    <path android:fillColor="#00000000" android:strokeColor="#A4D6E0"
+        android:strokeWidth="3" android:strokeLineCap="round"
+        android:pathData="M58,68Q64,74 70,68"/>
+    <path android:fillColor="#B49CFF"
+        android:pathData="M46,93H82Q90,93 90,101V107Q90,115 82,115H46Q38,115 38,107V101Q38,93 46,93Z"/>
+    <path android:fillColor="#0A1119" android:pathData="M59,109L64,99L69,109Z"/>
+</vector>

@@ -1,4 +1,4 @@
-![Prism Companion — Oncilla Digital Archive, illustrative cover](docs/brand/cover.jpg)
+![Prism Companion · ONCILLA Night Lab](docs/brand/cover.jpg)
 
 # Prism Companion
 
